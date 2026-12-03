@@ -8,3 +8,10 @@ You will work through activities in the [`activities` folder](./activities/) in 
 - [Activity 3: Derm-Assist Risk Register](./activities/activity-3/activity-3_start.md)
 - [Activity 4: Risk Curveball Challenge](./activities/activity-4/activity-4_start.md)
 - [Activity 5: AWS Prototyping in Action](./activities/activity-5/activity-5_start.md)
+
+Environment name and version 
+Libraries used 
+Dataset name and source 
+Pretrained model used 
+Any changes made 
+Date/time of the run 
